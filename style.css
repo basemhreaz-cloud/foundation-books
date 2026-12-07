@@ -51,7 +51,7 @@ html[lang="en"] .ar{display:none!important}
 html[lang="en"] body{font-family:var(--font-head);font-weight:600}
 
 /* ---------- top bar ---------- */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(254,242,230,.96);border-bottom:1px solid transparent}
+.topbar{position:sticky;top:0;z-index:40;background:var(--cream);border-bottom:1px solid var(--line)}
 .topbar.is-stuck{border-bottom-color:var(--line)}
 .bar{display:flex;align-items:center;gap:14px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
@@ -93,7 +93,7 @@ html[dir="ltr"] .link::after{content:"→"}
 .link:hover{color:var(--ink)}
 
 /* ---------- hero ---------- */
-.hero{position:relative;padding:clamp(30px,4.5vw,58px) 0 clamp(34px,5vw,64px);overflow:hidden}
+.hero{position:relative;padding:clamp(22px,3.4vw,42px) 0 clamp(26px,3.6vw,46px);overflow:hidden}
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(78% 62% at 22% 0%,rgba(238,154,123,.22),transparent 70%);
@@ -112,14 +112,14 @@ html[lang="en"] .hero h1{font-size:clamp(29px,3.7vw,42px)}
 .hero-note{margin-top:16px;font-size:13.5px;color:var(--ink-2)}
 .hero-shelf{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:10px}
 .hero-shelf img{
-  width:auto;height:clamp(196px,20vw,296px);border-radius:var(--r-2);
+  width:auto;height:clamp(214px,21.5vw,322px);border-radius:var(--r-2);
   box-shadow:var(--sh-2);border:1px solid rgba(255,255,255,.75);background:var(--paper);
 }
-.hero-shelf img:nth-child(2){height:clamp(216px,22vw,326px);z-index:2}
+.hero-shelf img:nth-child(2){height:clamp(236px,23.5vw,354px);z-index:2}
 .hero-shelf img:nth-child(1),.hero-shelf img:nth-child(3){opacity:.98}
 
 /* ---------- sections ---------- */
-.sec{padding:clamp(50px,6vw,82px) 0}
+.sec{padding:clamp(42px,4.6vw,64px) 0}
 .sec--paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sec-head{max-width:58ch}
 .kicker{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;color:var(--peach-ink);letter-spacing:.02em;margin-bottom:14px}
@@ -322,6 +322,7 @@ dialog.lightbox .close{
 }
 
 /* ---------- wordmark lockup ---------- */
+html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .mark{flex:none;display:block}
 .wm{display:flex;flex-direction:column;justify-content:center;min-width:0}
 .wm-eyebrow{font-family:var(--font-head);font-weight:600;font-size:9px;letter-spacing:.18em;color:var(--violet);line-height:1;margin-bottom:3px}
