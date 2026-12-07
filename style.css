@@ -124,11 +124,11 @@ html[dir="rtl"] .eyebrow{border-radius:var(--r-sm)}
 .hero-note{margin-top:14px;font-size:13.5px;color:var(--ink-soft)}
 .hero-art{position:relative;display:flex;justify-content:center;align-items:center;gap:6px;min-height:380px}
 .hero-art img{
-  height:330px;width:auto;border-radius:var(--r-md);box-shadow:var(--shadow-md);
+  height:clamp(170px,19vw,300px);width:auto;border-radius:var(--r-md);box-shadow:var(--shadow-md);
   border:1px solid rgba(255,255,255,.7);background:var(--white);
 }
 .hero-art img:nth-child(1){transform:rotate(-7deg) translateY(10px)}
-.hero-art img:nth-child(2){transform:translateY(-10px);z-index:2;height:360px}
+.hero-art img:nth-child(2){transform:translateY(-10px);z-index:2;height:clamp(190px,21vw,330px)}
 .hero-art img:nth-child(3){transform:rotate(7deg) translateY(10px)}
 @media (max-width:860px){
   .hero-grid{grid-template-columns:1fr;gap:22px}
