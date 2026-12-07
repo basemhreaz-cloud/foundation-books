@@ -338,7 +338,7 @@ footer{margin-top:56px;background:var(--white);border-top:1px solid var(--line)}
   .topbar-inner{padding:6px 10px;gap:10px}
   .brand img{width:28px}
   .topnav{gap:8px;margin-inline-start:auto;flex:none}
-  .nav-order{padding:8px 11px;font-size:12.5px;white-space:nowrap;flex:none}
+  .topnav a.nav-order{padding:8px 12px;font-size:12.5px;line-height:1.35;white-space:nowrap;flex:none}
   .icon-btn{width:32px;height:32px;flex:none}
   .hero-art{gap:8px;padding:0 2px}
   .hero-art img{height:132px}
