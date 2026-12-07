@@ -305,10 +305,10 @@ dialog.lightbox .close{
 @media (max-width:560px){
   body{font-size:16px;line-height:1.78}
   .wrap{padding:0 16px}
-  .bar{height:56px;gap:10px}
+  .bar{height:60px;gap:10px}
   .brand img{width:28px}
   .brand img.mark{height:34px;width:auto}
-  .brand .lk{height:38px;width:auto}
+  .brand .lk{height:44px;width:auto}
   .brand-name{font-size:10.5px;letter-spacing:.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .topnav{gap:8px;flex:none}
   .topnav a.nav-order{padding:8px 11px;font-size:12px;white-space:nowrap;flex:none}
