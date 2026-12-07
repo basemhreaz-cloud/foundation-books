@@ -41,6 +41,7 @@ body{
   background:var(--cream);
   line-height:1.75;
   font-size:17px;
+  overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%;display:block}
@@ -210,6 +211,8 @@ html[dir="rtl"] .eyebrow{border-radius:var(--r-sm)}
 .crumbs{font-size:13.5px;color:var(--ink-soft);padding:18px 0 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .crumbs a{color:var(--violet)}
 .book-hero{display:grid;grid-template-columns:340px 1fr;gap:34px;padding:22px 0 10px;align-items:start}
+.book-hero>*{min-width:0}
+.book-body>*,.panel,.order-card{min-width:0}
 .book-cover{
   position:sticky;top:84px;background:var(--white);border:1px solid var(--line);
   border-radius:var(--r-lg);padding:12px;box-shadow:var(--shadow-md);
@@ -260,7 +263,7 @@ html[dir="rtl"] .eyebrow{border-radius:var(--r-sm)}
 
 /* samples */
 .samples{margin-top:8px}
-.sample-row{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.sample-row{display:flex;gap:12px;overflow-x:auto;max-width:100%;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .sample-row button{
   flex:0 0 220px;scroll-snap-align:start;padding:0;border:1px solid var(--line);border-radius:var(--r-md);
   overflow:hidden;background:var(--cream-2);cursor:zoom-in;box-shadow:var(--shadow-sm);
