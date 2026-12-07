@@ -58,6 +58,7 @@ html[lang="en"] body{font-family:var(--font-head);font-weight:600}
 .brand img{width:32px;height:auto;flex:none}
 /* approved master badge: wide oval, sized by height so the header stays put */
 .brand img.mark{height:40px;width:auto}
+.brand .lk{height:48px;width:auto;display:block}
 .foot-brand img.mark{height:34px;width:auto}
 .brand-name{font-family:var(--font-head);font-weight:700;font-size:13.5px;letter-spacing:.02em;line-height:1.15;white-space:nowrap;display:block}
 html[lang="en"] .brand-name{letter-spacing:.01em}
@@ -307,6 +308,7 @@ dialog.lightbox .close{
   .bar{height:56px;gap:10px}
   .brand img{width:28px}
   .brand img.mark{height:34px;width:auto}
+  .brand .lk{height:38px;width:auto}
   .brand-name{font-size:10.5px;letter-spacing:.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .topnav{gap:8px;flex:none}
   .topnav a.nav-order{padding:8px 11px;font-size:12px;white-space:nowrap;flex:none}
