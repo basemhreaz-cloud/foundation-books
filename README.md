@@ -1,4 +1,4 @@
-# ENGLISH SAVANT — foundation books store
+# English Seventh Books — foundation books store
 
 A small static store for the three foundation books. No build step, no framework,
 no paid hosting. It is plain HTML, one stylesheet, one tiny script, and images.
