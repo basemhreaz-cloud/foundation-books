@@ -1,4 +1,4 @@
-/* ENGLISH SAVANT — foundation books store
+/* English Seventh Books — foundation books store
    Brand identity v2: indigo, violet, peach, cream.
    No full circles, soft rounded corners everywhere, light shadows, RTL/LTR flip. */
 
@@ -71,7 +71,7 @@ html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,html[lang="en"] h4{font
 }
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .brand img{width:34px;height:auto;flex:none}
-.brand-name{font-family:var(--font-head);font-weight:700;font-size:15px;letter-spacing:.08em;line-height:1.1;white-space:nowrap}
+.brand-name{font-family:var(--font-head);font-weight:700;font-size:13.5px;letter-spacing:.04em;line-height:1.1;white-space:nowrap}
 .brand-sub{font-size:11.5px;color:var(--ink-soft);line-height:1.2;margin-top:2px}
 .topnav{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
 .topnav a{font-size:14.5px;padding:7px 12px;border-radius:var(--r-sm);color:var(--ink-soft);transition:background .15s,color .15s}
@@ -97,7 +97,7 @@ html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,html[lang="en"] h4{font
 }
 .icon-btn:hover{background:var(--violet-soft)}
 .icon-btn svg{width:18px;height:18px}
-@media (max-width:760px){
+@media (max-width:900px){
   .topnav a:not(.nav-order){display:none}
   .brand-sub{display:none}
 }
@@ -304,7 +304,7 @@ footer{margin-top:56px;background:var(--white);border-top:1px solid var(--line)}
 .footer-links{display:grid;gap:8px}
 .footer-brand{display:flex;gap:10px;align-items:center;margin-bottom:10px}
 .footer-brand img{width:30px}
-.footer-brand strong{font-family:var(--font-head);letter-spacing:.08em;font-size:14px}
+.footer-brand strong{font-family:var(--font-head);letter-spacing:.04em;font-size:14px}
 .copy{border-top:1px solid var(--line);padding:14px 0;font-size:12.5px;color:var(--ink-soft);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (max-width:760px){.footer-inner{grid-template-columns:1fr;gap:18px}}
 
@@ -318,8 +318,8 @@ footer{margin-top:56px;background:var(--white);border-top:1px solid var(--line)}
   .topbar-inner{padding:6px 10px;gap:8px}
   .brand{min-width:0;overflow:hidden}
   .brand img{width:30px}
-  .brand-name{display:none}
-  .brand-sub{font-size:11px}
+  .brand-name{display:block;font-size:10.5px;letter-spacing:.02em;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .brand-sub{display:none}
   .nav-order{padding:9px 12px;font-size:13.5px}
   .icon-btn{width:34px;height:34px}
   .hero{padding-top:22px}
