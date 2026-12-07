@@ -20,7 +20,7 @@
 
 window.STORE = {
   name: { ar: 'كتب التأسيس', en: 'Foundation Books' },
-  brand: { ar: 'English Seventh Books', en: 'English Seventh Books' },
+  brand: { ar: 'English Savant Books', en: 'English Savant Books' },
   whatsappDisplay: '01156176205',
 
   currency: { code: 'EGP', ar: 'ج.م', en: 'EGP' },
