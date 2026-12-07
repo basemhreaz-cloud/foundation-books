@@ -311,3 +311,23 @@ footer{margin-top:56px;background:var(--white);border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ---------- small phones ---------- */
+@media (max-width:560px){
+  .topbar-inner{padding:6px 10px;gap:8px}
+  .brand{min-width:0;overflow:hidden}
+  .brand img{width:30px}
+  .brand-name{display:none}
+  .brand-sub{font-size:11px}
+  .nav-order{padding:9px 12px;font-size:13.5px}
+  .icon-btn{width:34px;height:34px}
+  .hero{padding-top:22px}
+  .hero-art img{height:140px}
+  .hero-art img:nth-child(2){height:156px}
+  .hero h1{font-size:29px}
+  .hero-lead{font-size:16px}
+  .section{padding:38px 0}
+  .book-hero{padding-top:14px}
+  .sample-row button{flex-basis:170px}
+  .footer-inner{padding:26px 0}
+}
