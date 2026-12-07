@@ -1,4 +1,4 @@
-/* English Seventh Books foundation books store — small, dependency-free behaviour */
+/* English Savant Books foundation books store — small, dependency-free behaviour */
 (function () {
   'use strict';
 
