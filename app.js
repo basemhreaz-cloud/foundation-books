@@ -30,32 +30,6 @@
     applyLang(root.getAttribute('lang') === 'ar' ? 'en' : 'ar');
   });
 
-  /* ---------- prices and shipping (from config.js) ---------- */
-  function money(n) {
-    var cur = STORE.currency || { ar: 'ج.م', en: 'EGP' };
-    return n + ' ' + (root.getAttribute('lang') === 'ar' ? cur.ar : cur.en);
-  }
-
-  function paintCommerce() {
-    var books = STORE.books || {};
-    var slots = document.querySelectorAll('[data-price]');
-    for (var i = 0; i < slots.length; i++) {
-      var id = slots[i].getAttribute('data-price');
-      var book = books[id];
-      var on = book && typeof book.price === 'number' && book.price > 0;
-      slots[i].setAttribute('data-has-price', on ? 'yes' : 'no');
-      var amount = slots[i].querySelector('[data-price-amount]');
-      if (amount) amount.textContent = on ? money(book.price) : '';
-    }
-
-    var fee = STORE.shipping && STORE.shipping.fee;
-    var fees = document.querySelectorAll('[data-shipping-fee]');
-    for (var j = 0; j < fees.length; j++) {
-      fees[j].textContent = typeof fee === 'number' && fee > 0 ? money(fee) : '';
-      fees[j].hidden = !(typeof fee === 'number' && fee > 0);
-    }
-  }
-  paintCommerce();
 
   /* ---------- order links come from config.js ---------- */
   (function wireOrders() {
