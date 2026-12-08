@@ -63,7 +63,7 @@ html[lang="en"] body{font-family:var(--font-head);font-weight:700}
 html[lang="en"] .brand-name{letter-spacing:.01em}
 .brand-sub{font-size:13px;color:var(--ink-2);line-height:1.2;margin-top:1px;display:block}
 .topnav{display:flex;align-items:center;gap:4px;margin-inline-start:auto}
-.topnav a{font-size:14px;padding:8px 12px;border-radius:var(--r-1);color:var(--ink-2)}
+.topnav a{font-size:14px;padding:8px 12px;border-radius:var(--r-1);color:var(--ink-2);display:inline-flex;align-items:center;min-height:44px}
 .topnav a:hover{background:var(--violet-soft);color:var(--ink)}
 /* header order CTA: .topnav a (0,1,1) beat .btn-primary (0,1,0), leaving ink-2
    #4a3966 text on the indigo fill at 1.75:1. Pin the pair here. */
