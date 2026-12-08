@@ -356,4 +356,4 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .foot-links a{display:inline-flex;align-items:center;min-height:44px}
 .brand-name,.card-label,.meta .tag,.fact .n,.step .n,.book-media .tag,.topnav a.nav-order{font-size:13px}
 .fine{font-size:14px}
-@media (max-width:360px){.btn-primary{white-space:nowrap;font-size:15px;padding-inline:14px}}
+@media (max-width:360px){.btn-primary{white-space:nowrap;font-size:15px;padding-inline:14px}.topnav a.nav-order{padding-inline:9px;font-size:14px}.topnav .lk{height:38px;width:auto}}
