@@ -1,48 +1,26 @@
 /* ------------------------------------------------------------------
-   متجر كتب التأسيس — إعدادات المتجر
-   Store settings. Edit this file only; no other file needs touching.
-
-   NO PRICES ON THE STORE. This is a decision, not a gap: the store
-   shows no price and no shipping figure anywhere. Every order button
-   opens WhatsApp with a short message naming the book, and the price
-   and shipping are answered there.
-
-   HOW TO CHANGE AN ORDER MESSAGE
-   Edit order.text, then regenerate order.url with tools links whatsapp
-   so the Arabic stays correctly encoded, and paste the new url here.
+   متجر كتب إنجلش سافانت — إعدادات الطلب
+   Store settings. Order links only; NO PRICES anywhere on the store.
    ------------------------------------------------------------------ */
-
 window.STORE = {
-  name: { ar: 'كتب التأسيس', en: 'Foundation Books' },
+  name: { ar: 'كتب إنجلش سافانت', en: 'English Savant Books' },
   brand: { ar: 'English Savant Books', en: 'English Savant Books' },
   whatsappDisplay: '01156176205',
-
-
   books: {
-    l1: {
-      order: {
-        text: 'السلام عليكم مستر باسم، عايز أطلب كتاب تأسيس الحروف (Level 1 – ABC Foundation).',
-        url: 'https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3+%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81+%28Level+1+%E2%80%93+ABC+Foundation%29.'
-      }
-    },
-    l2: {
-      order: {
-        text: 'السلام عليكم مستر باسم، عايز أطلب كتاب تأسيس الأصوات (Level 2 – Phonics).',
-        url: 'https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3+%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA+%28Level+2+%E2%80%93+Phonics%29.'
-      }
-    },
-    l3: {
-      order: {
-        text: 'السلام عليكم مستر باسم، عايز أطلب كتاب تأسيس الجمل (Level 3 – My First Sentences).',
-        url: 'https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3+%D8%A7%D9%84%D8%AC%D9%85%D9%84+%28Level+3+%E2%80%93+My+First+Sentences%29.'
-      }
-    },
-    all: {
-      order: {
-        text: 'السلام عليكم مستر باسم، عايز أستفسر عن كتب التأسيس التلاتة (الحروف، الأصوات، الجمل).',
-        url: 'https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1+%D8%B9%D9%86+%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3+%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D8%AA%D8%A9+%28%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%D8%8C+%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA%D8%8C+%D8%A7%D9%84%D8%AC%D9%85%D9%84%29.'
-      }
-    }
-  },
-
+    l1: { order: { text: "السلام عليكم مستر باسم، عايز أطلب المستوى الأول — حروف اللغة الإنجليزية (Letters A–Z).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%A7%D9%84%D8%A3%D9%88%D9%84+%E2%80%94+%D8%AD%D8%B1%D9%88%D9%81+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9+%28Letters+A%E2%80%93Z%29." } },
+    l2: { order: { text: "السلام عليكم مستر باسم، عايز أطلب المستوى الثاني — أصوات الحروف القصيرة (Short Vowels).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A+%E2%80%94+%D8%A3%D8%B5%D9%88%D8%A7%D8%AA+%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81+%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1%D8%A9+%28Short+Vowels%29." } },
+    l3: { order: { text: "السلام عليكم مستر باسم، عايز أطلب المستوى الثالث — الأصوات الطويلة والتراكيب (Long Vowels & Digraphs).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB+%E2%80%94+%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA+%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%D8%A9+%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%83%D9%8A%D8%A8+%28Long+Vowels+%26+Digraphs%29." } },
+    l4: { order: { text: "السلام عليكم مستر باسم، عايز أطلب المستوى الرابع — من الكلمة للجملة (My First Sentences).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9+%E2%80%94+%D9%85%D9%86+%D8%A7%D9%84%D9%83%D9%84%D9%85%D8%A9+%D9%84%D9%84%D8%AC%D9%85%D9%84%D8%A9+%28My+First+Sentences%29." } },
+    l5: { order: { text: "السلام عليكم مستر باسم، عايز أطلب المستوى الخامس — قواعد الإنجليزي من الأول (Grammar from the Start).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89+%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3+%E2%80%94+%D9%82%D9%88%D8%A7%D8%B9%D8%AF+%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A+%D9%85%D9%86+%D8%A7%D9%84%D8%A3%D9%88%D9%84+%28Grammar+from+the+Start%29." } },
+    g1: { order: { text: "السلام عليكم مستر باسم، عايز أعرف ميعاد نزول كتاب أولى ابتدائي الترم التاني.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B9%D8%A7%D8%AF+%D9%86%D8%B2%D9%88%D9%84+%D9%83%D8%AA%D8%A7%D8%A8+%D8%A3%D9%88%D9%84%D9%89+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A." } },
+    g2: { order: { text: "السلام عليكم مستر باسم، عايز أعرف ميعاد نزول كتاب تانية ابتدائي الترم التاني.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B9%D8%A7%D8%AF+%D9%86%D8%B2%D9%88%D9%84+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AA%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A." } },
+    g3: { order: { text: "السلام عليكم مستر باسم، عايز أعرف ميعاد نزول كتاب تالتة ابتدائي الترم التاني.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B9%D8%A7%D8%AF+%D9%86%D8%B2%D9%88%D9%84+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AA%D8%A7%D9%84%D8%AA%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A." } },
+    g4: { order: { text: "السلام عليكم مستر باسم، عايز أطلب كتاب رابعة ابتدائي — الترم التاني (٢٠٦ صفحة).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%E2%80%94+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A+%28%D9%A2%D9%A0%D9%A6+%D8%B5%D9%81%D8%AD%D8%A9%29." } },
+    g5: { order: { text: "السلام عليكم مستر باسم، عايز أطلب كتاب خامسة ابتدائي — الترم التاني (٢٠٨ صفحات).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%AE%D8%A7%D9%85%D8%B3%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%E2%80%94+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A+%28%D9%A2%D9%A0%D9%A8+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA%29." } },
+    g6: { order: { text: "السلام عليكم مستر باسم، عايز أطلب كتاب سادمة ابتدائي — الترم التاني (٢٢٠ صفحة).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%83%D8%AA%D8%A7%D8%A8+%D8%B3%D8%A7%D8%AF%D9%85%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A+%E2%80%94+%D8%A7%D9%84%D8%AA%D8%B1%D9%85+%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A+%28%D9%A2%D9%A2%D9%A0+%D8%B5%D9%81%D8%AD%D8%A9%29." } },
+    g6r: { order: { text: "السلام عليكم مستر باسم، عايز أعرف ميعاد نزول كتاب المراجعة والاختبارات لسادمة ابتدائي.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B9%D8%A7%D8%AF+%D9%86%D8%B2%D9%88%D9%84+%D9%83%D8%AA%D8%A7%D8%A8+%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA+%D9%84%D8%B3%D8%A7%D8%AF%D9%85%D8%A9+%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A." } },
+    sec3: { order: { text: "السلام عليكم مستر باسم، عايز أطلب مذكرة تأسيس تالتة ثانوي (٢٣٠ صفحة).", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%85%D8%B0%D9%83%D8%B1%D8%A9+%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3+%D8%AA%D8%A7%D9%84%D8%AA%D8%A9+%D8%AB%D8%A7%D9%86%D9%88%D9%8A+%28%D9%A2%D9%A3%D9%A0+%D8%B5%D9%81%D8%AD%D8%A9%29." } },
+    rev: { order: { text: "السلام عليكم مستر باسم، عايز أعرف ميعاد نزول المراجعات النهائية للثانوي.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B9%D8%A7%D8%AF+%D9%86%D8%B2%D9%88%D9%84+%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA+%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9+%D9%84%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A." } },
+    all: { order: { text: "السلام عليكم مستر باسم، عايز أستفسر عن كتب إنجلش سافانت.", url: "https://wa.me/201156176205?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%B3%D8%AA%D8%B1+%D8%A8%D8%A7%D8%B3%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1+%D8%B9%D9%86+%D9%83%D8%AA%D8%A8+%D8%A5%D9%86%D8%AC%D9%84%D8%B4+%D8%B3%D8%A7%D9%81%D8%A7%D9%86%D8%AA." } },
+  }
 };
