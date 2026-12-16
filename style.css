@@ -458,3 +458,13 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .card-body{text-align:start}
 .prep-list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 18px;padding:0;list-style:none}
 .prep-list li{font-size:13.5px;font-weight:700;color:var(--violet);background:var(--violet-soft);padding:6px 12px;border-radius:999px}
+
+/* ---------- footer layout (fix: single-child .foot grid made links stack with huge gaps) ---------- */
+.foot{display:block;padding:0}
+.foot-inner{display:grid;grid-template-columns:1.6fr 1fr;gap:28px 40px;padding-block:40px 26px;align-items:start}
+.foot-brand{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:0}
+.foot-brand .ar,.foot-brand .en{display:block}
+.foot-copy{border-top:0;padding:0;margin:0;max-width:36ch;display:block;font-size:13.5px;line-height:1.8}
+.foot-links{display:grid;gap:10px;align-content:start}
+.foot-links a{display:inline-flex;min-height:32px;align-items:center}
+@media (max-width:640px){.foot-inner{grid-template-columns:1fr;gap:22px;padding-block:30px 22px}}
