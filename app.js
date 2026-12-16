@@ -65,3 +65,10 @@
     });
   }
 })();
+
+/* layout guard: one book per row on desktop (cards carry sample strips) */
+(function () {
+  var s = document.createElement('style');
+  s.textContent = '@media(min-width:821px){.books{grid-template-columns:minmax(0,1fr)!important;margin-top:0!important}}';
+  document.head.appendChild(s);
+})();
