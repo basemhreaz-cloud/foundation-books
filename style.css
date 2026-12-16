@@ -385,10 +385,12 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .books{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:0}
 .card{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-3);padding:18px;box-shadow:var(--sh-1)}
 .card.is-soon{background:var(--cream-2);border-style:dashed;grid-template-columns:1fr}
+.card.is-flat{grid-template-columns:1fr}
 .card-media img{width:100%;height:auto;border-radius:var(--r-2);border:1px solid var(--line);background:#fff}
 .card-label{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--violet)}
 .card-title{font-size:clamp(19px,2.2vw,24px);margin:0 0 6px}
 .card-sub{margin:0 0 10px;font-size:13.5px;color:var(--ink-2)}
+.card-note{margin:0;font-size:13.5px;color:var(--ink-2);opacity:.8}
 .card-list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .card-list li{position:relative;padding-inline-start:16px;font-size:14.5px;color:var(--ink-2)}
 .card-list li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:6px;height:6px;border-radius:2px;background:var(--peach)}
