@@ -5,15 +5,15 @@ no paid hosting. It is plain HTML, one stylesheet, one tiny script, and images.
 
 ## The series
 
-Five printed books, all A4: letters (118 pages), short vowels (119), long vowels
-and digraphs (140), sentences (73), grammar (85) — 535 pages in total. Every book
-is A4; there is no other size.
+Five printed books, all A4: letters, short vowels, long vowels and digraphs,
+sentences, grammar. Every book is A4; there is no other size, and page counts are
+never printed on the site or in the store.
 
 ## Pages
 
 - `index.html` — home: the five levels, why the series, how to order.
-- `foundation.html` — the foundation section: the five levels with their pages,
-  sample pages, and the link out to the site's book page.
+- `foundation.html` — the foundation section: the five levels, sample pages,
+  and the link out to the site's book page.
 - `book-l1.html`, `book-l2.html`, `book-l3.html` — redirect stubs to
   `foundation.html`, kept only so old links still land.
 
