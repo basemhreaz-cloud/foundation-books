@@ -1,14 +1,21 @@
 # English Savant Books — foundation books store
 
-A small static store for the three foundation books. No build step, no framework,
+A small static store for the foundation books. No build step, no framework,
 no paid hosting. It is plain HTML, one stylesheet, one tiny script, and images.
+
+## The series
+
+Five printed books, all A4: letters (118 pages), short vowels (119), long vowels
+and digraphs (140), sentences (73), grammar (85) — 535 pages in total. Every book
+is A4; there is no other size.
 
 ## Pages
 
-- `index.html` — home: the three books, why the series, how to order.
-- `book-l1.html` — Level 1, تأسيس الحروف / ABC Foundation (120 pages).
-- `book-l2.html` — Level 2, تأسيس الأصوات / Phonics (253 pages).
-- `book-l3.html` — Level 3, تأسيس الجمل / My First Sentences (176 pages).
+- `index.html` — home: the five levels, why the series, how to order.
+- `foundation.html` — the foundation section: the five levels with their pages,
+  sample pages, and the link out to the site's book page.
+- `book-l1.html`, `book-l2.html`, `book-l3.html` — redirect stubs to
+  `foundation.html`, kept only so old links still land.
 
 Arabic is the default; the EN button in the header switches the whole page to
 English and flips the layout left to right. The choice is remembered in the browser.
