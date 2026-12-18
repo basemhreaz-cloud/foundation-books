@@ -62,7 +62,7 @@
       '.lightbox .lb-prev{right:8px}.lightbox .lb-next{left:8px}' +
       '.lightbox .lb-count{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);' +
       'background:rgba(43,27,77,.88);color:#fff;font:600 13px/1 system-ui,sans-serif;padding:6px 12px;' +
-      'border-radius:999px;letter-spacing:.02em;pointer-events:none}' +
+      'border-radius:999px;letter-spacing:.02em;pointer-events:none;direction:ltr;unicode-bidi:isolate}' +
       '.lightbox .lb-count[hidden]{display:none}';
     document.head.appendChild(st);
 
@@ -102,7 +102,7 @@
       big.alt = it.alt || '';
       prevBtn.disabled = idx === 0;
       nextBtn.disabled = idx === list.length - 1;
-      countEl.textContent = ar(idx + 1) + ' / ' + ar(list.length);
+      countEl.textContent = '\u2066' + ar(idx + 1) + ' / ' + ar(list.length) + '\u2069';
       countEl.hidden = list.length < 2;
     }
 
