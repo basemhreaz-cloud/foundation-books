@@ -5,4 +5,34 @@
   <url><loc>https://basemhreaz-cloud.github.io/foundation-books/primary.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://basemhreaz-cloud.github.io/foundation-books/prep.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://basemhreaz-cloud.github.io/foundation-books/secondary.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url>
+    <loc>https://basemhreaz-cloud.github.io/foundation-books/book-l1.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://basemhreaz-cloud.github.io/foundation-books/book-l2.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://basemhreaz-cloud.github.io/foundation-books/book-l3.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://basemhreaz-cloud.github.io/foundation-books/book-l4.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://basemhreaz-cloud.github.io/foundation-books/book-l5.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
