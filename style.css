@@ -414,7 +414,7 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .lightbox{border:0;padding:0;background:transparent;max-width:min(92vw,720px);max-height:92vh}
 .lightbox img{width:auto;max-width:100%;max-height:88vh;border-radius:14px;box-shadow:0 24px 60px rgba(20,10,40,.45)}
 .lightbox::backdrop{background:rgba(20,10,40,.72)}
-.lb-close{position:fixed;top:14px;inset-inline-end:14px;width:40px;height:40px;border-radius:999px;border:0;background:var(--cream);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.lb-close{position:fixed;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:999px;border:0;background:var(--cream);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
 
 @media (max-width:960px){.section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){
@@ -506,3 +506,13 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .nav-drawer a.is-active{background:var(--violet-soft);color:var(--ink);font-weight:700}
 /* ---------- visible label above the sample strip ---------- */
 .samples-title{font-size:13px;font-weight:800;color:var(--ink-2);margin:16px 0 2px}
+
+/* ---------- mobile header: the order CTA moves into the section menu ---------- */
+@media (max-width:900px){
+  .topnav a.nav-order{display:none}
+  .nav-drawer a.nav-order{display:flex;justify-content:center;background:var(--ink);color:#fff;font-weight:700;margin-top:8px}
+  .nav-drawer a.nav-order .en,.nav-drawer a.nav-order .ar{color:#fff}
+}
+/* stat chips read "٥ مراحل", not "مراحل ٥" */
+html[dir="rtl"] .stats li{direction:rtl}
+html[dir="rtl"] .stats li>span{direction:rtl}

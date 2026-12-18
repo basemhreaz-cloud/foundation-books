@@ -92,6 +92,12 @@
     if (a.classList.contains('is-active')) c.classList.add('is-active');
     panel.appendChild(c);
   });
+  var order = nav.querySelector('a.nav-order');
+  if (order) {
+    var cta = order.cloneNode(true);
+    cta.className = 'nav-order';
+    panel.appendChild(cta);
+  }
   var bar = nav.parentNode;
   bar.appendChild(btn);
   bar.parentNode.appendChild(panel);
