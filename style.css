@@ -3,9 +3,6 @@
    Calm, premium, light: no full circles, soft rounded corners, hairline borders,
    two small shadows, no blur effects. RTL/LTR flip. */
 
-@font-face{font-family:'IBM Plex Sans Arabic';src:url('fonts/plex-ar-400.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'IBM Plex Sans Arabic';src:url('fonts/plex-ar-700.woff2') format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:'Bricolage Grotesque';src:url('fonts/bricolage-700-sub.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
 :root{
   --ink:#1c0f3a;
@@ -24,11 +21,12 @@
   --sh-2:0 14px 34px -18px rgba(28,15,58,.28);
   --r-1:12px; --r-2:18px; --r-3:24px; --r-4:30px;
   --max:1100px;
-  --font-ar:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --font-head:'Bricolage Grotesque','IBM Plex Sans Arabic',system-ui,sans-serif;
+  --font-ar:'IBM Plex Sans Arabic',Tahoma,sans-serif;
+  --font-head:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box}
+button,input,select,textarea{font-family:inherit}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px}
 body{
   margin:0;font-family:var(--font-ar);font-weight:400;color:var(--ink);
@@ -505,7 +503,7 @@ html[dir="rtl"] .brand,html[dir="rtl"] .foot-brand{flex-direction:row-reverse}
 .nav-drawer a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:15px;color:var(--ink-2);text-decoration:none}
 .nav-drawer a.is-active{background:var(--violet-soft);color:var(--ink);font-weight:700}
 /* ---------- visible label above the sample strip ---------- */
-.samples-title{font-size:13px;font-weight:800;color:var(--ink-2);margin:16px 0 2px}
+.samples-title{font-size:13px;font-weight:700;color:var(--ink-2);margin:16px 0 2px}
 
 /* ---------- mobile header: the order CTA moves into the section menu ---------- */
 @media (max-width:900px){
