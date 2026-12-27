@@ -536,3 +536,11 @@ html[lang="ar"] .offer-kicker{letter-spacing:0}
   .samples--full{grid-template-columns:1fr;gap:16px;margin-top:12px}
   .samples--full .sample{border-radius:14px}
 }
+
+/* compact offer strip (home page) */
+.offer-band--compact{padding:clamp(14px,2vw,22px);gap:clamp(12px,2.4vw,26px)}
+.offer-band--compact .offer-title{font-size:clamp(19px,2.2vw,26px)}
+.offer-band--compact .offer-sub{font-size:15px;margin-top:6px}
+.offer-band--compact .offer-price{min-width:140px;padding:12px 18px}
+.offer-band--compact .offer-now{font-size:clamp(34px,4vw,44px)}
+.offer-band--compact .offer-btn{margin-top:12px}
