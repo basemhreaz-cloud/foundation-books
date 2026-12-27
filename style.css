@@ -530,6 +530,8 @@ html[lang="ar"] .offer-kicker{letter-spacing:0}
 @media (max-width:720px){.offer-band{grid-template-columns:1fr;text-align:center;padding:18px 14px;gap:14px}.offer-sub{font-size:15px;line-height:1.65;margin-top:8px}.offer-chips{gap:7px;margin-top:12px}.offer-btn{margin-top:14px}.offer-btn{justify-self:stretch;width:100%}.offer-chips{justify-content:center}.offer-price{min-width:0;padding:14px 18px;gap:0}.offer-now{font-size:44px}.offer-was{font-size:14px}}
 
 /* foundation: sample pages full width on phones so a whole page is readable */
+.samples--full{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.samples--full .sample:nth-child(4){grid-column:auto}
 @media (max-width:720px){
   .samples--full{grid-template-columns:1fr;gap:16px;margin-top:12px}
   .samples--full .sample{border-radius:14px}
