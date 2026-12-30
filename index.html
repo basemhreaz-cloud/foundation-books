@@ -83,11 +83,17 @@
 </section>
 
 <section class="sec sec--tight" id="offer"><div class="wrap">
+  <style>
+.offer-best{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:5px 13px;border-radius:999px;background:#4B2A8C;color:#FFF7EC;font-size:12.5px;font-weight:800;letter-spacing:.2px;box-shadow:0 6px 16px rgba(43,20,84,.22)}
+.offer-best::before{content:"★";font-size:11px;color:#FFC89A;line-height:1}
+@media(max-width:640px){.offer-best{font-size:12px;padding:5px 11px}}
+</style>
   <div class="offer-band offer-band--compact">
     <div class="offer-main">
+      <p class="offer-best"><span class="ar">العرض الأوفر</span><span class="en">Best value</span></p>
       <p class="offer-kicker"><span class="ar">عرض نهاية السنة</span><span class="en">Year-end offer</span></p>
       <h2 class="offer-title"><span class="ar">الخمس كتب كلهم بـ450 جنيه شامل الشحن</span><span class="en">All five books for EGP 450, shipping included</span></h2>
-      <p class="offer-sub"><span class="ar">بدل 540 جنيه — توفير 90 جنيه. العرض ساري لحد 10 يناير.</span><span class="en">Instead of EGP 540 — save EGP 90. The offer runs until 31 December.</span></p>
+      <p class="offer-sub"><span class="ar">بدل 540 جنيه — توفير 90 جنيه. العرض ساري لحد 10 يناير.</span><span class="en">Instead of EGP 540 — save EGP 90. The offer runs until 10 January.</span></p>
       <ul class="offer-chips">
         <li><span class="ar">شامل الشحن</span><span class="en">Shipping included</span></li>
         <li><span class="ar">توفير 90 جنيه</span><span class="en">Save EGP 90</span></li>
@@ -164,6 +170,28 @@
     </div>
   </div>
 </section>
+
+<!-- قسم آراء أولياء الأمور: مجهّز ومخفي لحد ما يبقى عندنا آراء حقيقية موثقة من أولياء أمور. ممنوع أي رأي متألف. للتفعيل: شيل style="display:none" وaria-hidden="true" من الـ<section> وضيف كارت لكل رأي حقيقي جوّه .reviews-grid -->
+<section class="sec" id="reviews" data-staged="hidden-until-real-reviews" style="display:none" aria-hidden="true"><div class="wrap">
+<style>
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.reviews-grid{grid-template-columns:1fr}}
+.review-card{margin:0;background:#FFFDF8;border:1px solid rgba(75,42,140,.12);border-radius:16px;padding:18px}
+.review-card blockquote{margin:0 0 12px;color:#2B1454;font-size:15px;line-height:1.8}
+.review-card figcaption{display:flex;flex-direction:column;gap:2px;font-size:13px;color:#6B5B85}
+.review-card figcaption strong{color:#2B1454}
+</style>
+  <div class="sec-head">
+    <p class="kicker"><span class="ar">آراء أولياء الأمور</span><span class="en">What parents say</span></p>
+    <h2><span class="ar">كلام من بيوت بتذاكر معانا</span><span class="en">Words from families using the books</span></h2>
+  </div>
+  <div class="reviews-grid">
+    <!-- مثال للشكل المطلوب لكل رأي حقيقي (اتشال عشان مفيش آراء متألفة):
+    <figure class="review-card"><blockquote><p>النص الحرفي اللي ولي الأمر قاله</p></blockquote><figcaption><strong>الاسم</strong><span>الصف / المحافظة</span></figcaption></figure>
+    -->
+  </div>
+</div></section>
 </main>
 <footer class="foot">
   <div class="wrap foot-inner">
