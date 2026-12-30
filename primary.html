@@ -23,6 +23,18 @@
 <link rel="stylesheet" href="style.css?v=37">
 <script data-goatcounter="https://english-savant.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<style>
+.browse-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:0 0 22px}
+.bb-search{flex:1 1 260px;max-width:420px}
+.bb-search input{width:100%;padding:12px 16px;border:1.5px solid #e6d5c3;border-radius:14px;background:#fff;font:inherit;font-size:15px;color:#2b1454}
+.bb-search input:focus{outline:none;border-color:#4B2A8C;box-shadow:0 0 0 3px rgba(75,42,140,.12)}
+.bb-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bb-chip{border:1.5px solid #e6d5c3;background:#fff;color:#4B2A8C;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2}
+.bb-chip.on{background:#2b1454;border-color:#2b1454;color:#fff}
+.bb-empty{text-align:center;color:#7a6a5d;font-size:14.5px;margin:6px 0 0}
+.card[hidden]{display:none!important}
+@media(max-width:640px){.browse-bar{gap:8px}.bb-chip{font-size:13px;padding:7px 12px}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -162,5 +174,24 @@
 <dialog class="lightbox"><button class="lb-close" type="button" data-close aria-label="إغلاق">×</button><img alt="صفحة عيّنة من الكتاب — Sample page from the book"></dialog>
 <script src="config.js?v=37"></script>
 <script src="app.js?v=39"></script>
+<script>
+(function(){
+var grid=document.querySelector('.books');if(!grid)return;
+var cards=[].slice.call(grid.querySelectorAll('.card'));
+var bar=document.createElement('div');bar.className='browse-bar';
+bar.innerHTML='<div class="bb-search"><input type="search" placeholder="دوّر باسم الكتاب أو المستوى…" aria-label="بحث في الكتب"></div><div class="bb-chips"></div><p class="bb-empty" hidden>مفيش كتاب بالاسم ده. جرّب كلمة تانية أو اختار «الكل».</p>';
+grid.parentNode.insertBefore(bar,grid);
+var chips=bar.querySelector('.bb-chips'),input=bar.querySelector('input'),empty=bar.querySelector('.bb-empty');
+function titleOf(c){var t=c.querySelector('.card-title .ar')||c.querySelector('h2 .ar')||c.querySelector('h2');return t?t.textContent.trim():'';}
+var seen={};
+function chip(label,idx){var b=document.createElement('button');b.type='button';b.className='bb-chip';b.setAttribute('data-idx',idx);b.textContent=label;chips.appendChild(b);return b;}
+chip('الكل','all').classList.add('on');
+cards.forEach(function(c,i){var full=titleOf(c),parts=full.split('·'),lab=(parts[0]||full).trim();if(seen[lab]&&parts[1])lab=parts[1].trim();seen[lab]=1;chip(lab,String(i));});
+var active='all';
+function apply(){var q=input.value.trim().toLowerCase(),n=0;cards.forEach(function(c,i){var ok=(active==='all'||active===String(i))&&(!q||c.textContent.toLowerCase().indexOf(q)>-1);c.hidden=!ok;if(ok)n++;});empty.hidden=n>0;}
+chips.addEventListener('click',function(e){var b=e.target.closest('.bb-chip');if(!b)return;active=b.getAttribute('data-idx');[].forEach.call(chips.children,function(x){x.classList.toggle('on',x===b);});apply();});
+input.addEventListener('input',apply);
+})();
+</script>
 </body>
 </html>
